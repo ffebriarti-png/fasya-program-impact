@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application structure
+- Keep this portfolio as a single, server-rendered TanStack Start index with in-page section anchors; its concise reading flow does not need separate pages or stored data.
+- Define the shared Raw Monospace design tokens and responsive grid rules in src/styles.css to keep the printed-spec-sheet look consistent.
