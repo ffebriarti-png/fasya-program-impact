@@ -54,7 +54,7 @@ function Index() {
         <section id="index" className="section-row manifest" aria-labelledby="manifest-heading">
           <div className="section-label">§00 / PROFILE</div>
           <div className="section-content">
-            <h1 id="manifest-heading">Program manager. 5+ years connecting teams, simplifying complexity, and turning plans into measurable impact.</h1>
+            <h1 id="manifest-heading">Product Manager. 5+ years connecting teams, simplifying complexity, and turning plans into measurable impact.</h1>
             <p className="muted intro">Cross-functional programs across e-commerce and finance. Experience aligning 15 teams and ~200 stakeholders, driving data-informed decisions, and improving processes with GenAI.</p>
           </div>
         </section>
