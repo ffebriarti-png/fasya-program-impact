@@ -1,6 +1,6 @@
-# Fasya Program Impact
 
-i would like a very minimalist one. This is my cv for now. (Personal website for Nur Fasya Febriarti, built from the attached CV "Fasya_CV_Program Manager.pdf", in the "Raw Monospace" direction: "shape my personal website around the terminal-inspired typography and stark contrast.")
+
+
 
 ## Locked
 - Visual direction "Raw Monospace", picked by the user: "shape my personal website around the terminal-inspired typography and stark contrast." Look like a printed spec sheet / terminal manifest: black ink on paper-white, 1px black gridlines, monospace type throughout.
