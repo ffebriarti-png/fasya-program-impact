@@ -94,7 +94,7 @@ function Index() {
 
       <footer id="contact" aria-label="Contact">
         <span className="footer-label">§05 / CONTACT</span>
-        <a className="email-link" href="mailto:ffebriarti@gmail.com">ffebriarti@gmail.com <span aria-hidden="true">↗</span></a>
+        <a className="email-link" href="mailto:hello@ffebriarti.site">hello@ffebriarti.site <span aria-hidden="true">↗</span></a>
         <a className="back-top" href="#index">BACK TO TOP ↑</a>
       </footer>
     </div>
