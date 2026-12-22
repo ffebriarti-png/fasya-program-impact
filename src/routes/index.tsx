@@ -4,9 +4,9 @@ import { useEffect, useState } from "react";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Nur Fasya Febriarti — Program Manager" },
-      { name: "description", content: "Program manager with 5+ years of experience connecting teams, improving processes, and delivering measurable impact across commerce and finance." },
-      { property: "og:title", content: "Nur Fasya Febriarti — Program Manager" },
+      { title: "Nur Fasya Febriarti — Product Manager" },
+      { name: "description", content: "Product Manager  with 5+ years of experience connecting teams, improving processes, and delivering measurable impact across e-commerce and finance." },
+      { property: "og:title", content: "Nur Fasya Febriarti — Product Management" },
       { property: "og:description", content: "Selected work in program delivery, product management, investment, and applied AI." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -82,8 +82,8 @@ function Index() {
 
         <div className="credentials">
           <section aria-labelledby="education-heading"><h2 id="education-heading" className="section-label">§03 / EDUCATION</h2>
-            <div className="education-item"><strong>MBA</strong><span>Cornell University<span className="muted credential-detail">SC Johnson College of Business</span></span></div>
-            <div className="education-item"><strong>B.ENG.</strong><span>Institut Teknologi Bandung<span className="muted credential-detail">Cum Laude</span></span></div>
+            <div className="education-item"><strong>MBA</strong><span>Cornell University<span className="muted credential-detail">SC Johnson College of Business | Tech </span></span></div>
+            <div className="education-item"><strong>B.Eng </strong><span>Institut Teknologi Bandung<span className="muted credential-detail">Engineering</span></span></div>
           </section>
           <section aria-labelledby="skills-heading"><h2 id="skills-heading" className="section-label">§04 / CORE SKILLS</h2>
             <p>End-to-end program delivery · Stakeholder alignment · Scope & milestone planning · Risk & issue escalation · Agile / Scrum</p>
